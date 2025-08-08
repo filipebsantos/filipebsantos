@@ -1,5 +1,7 @@
 ![top_banner](top_banner.jpg)
 
+![](https://komarev.com/ghpvc/?username=filipebsantos&color=green)
+
 ### 📌 Sobre mim  
 - 💻 Trabalhando em projeto pessoal com redes wifi Mikrotik + Unifi e desenvolvimento de software
 - 🚀 Explorando novas tecnologias para otimizar processos  
