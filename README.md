@@ -11,6 +11,5 @@
 ### 📲 Vamos conectar?  
 Me siga no Instagram para acompanhar minhas experiências e projetos:  
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/filipebezerra.dev.br/)  
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/filipebezerra-dev-br)](https://www.linkedin.com/in/filipebezerra-dev-br)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=instagram)](https://www.instagram.com/filipe.bsantos/) | [![Linkedin](https://img.shields.io/badge/LinkedIn-blue?style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipebezerra-dev) | [![YouTube](https://img.shields.io/badge/Youtube-ff0000?style=plastic&logo=youtube)](https://www.youtube.com/@filipepontodev)
 
